@@ -1,0 +1,20 @@
+{
+  "name": "webp-to-png",
+  "version": "1.0.0",
+  "dependencies": {
+    "canvas": "^3.1.0",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.3.6",
+    "electron": "^34.0.2"
+  },
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . --overwrite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

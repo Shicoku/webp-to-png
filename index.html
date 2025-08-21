@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>画像をPNGに変換</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Webp to PNG</h1>
+    <input type="file" id="fileInput" accept="image/*" />
+    <div id="dropZone">ここに画像をドラッグ＆ドロップ</div>
+    <button id="saveBtn">PNGを保存</button>
+    <br />
+    <img id="outputImg" alt="変換後の画像" style="border: 1px solid #000; max-width: 300px" />
+
+    <script src="./app.js"></script>
+  </body>
+</html>
